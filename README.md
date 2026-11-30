@@ -1,5 +1,14 @@
 # 이승호 · Sean Lee
 
+## 바로 방문하는 공개 프로젝트
+
+| 프로젝트 | 소개 | 바로가기 |
+| --- | --- | --- |
+| **Mathisto · 매티스토** | 직접 실험하며 배우는 수학·물리학 매거진 | **[매거진 읽기 →](https://ssnkoster.github.io/mathisto/)** · [GitHub 저장소](https://github.com/ssnkoster/mathisto) |
+| **Puzzle · 퍼즐 워밍업** | 단계별 힌트와 풀이로 즐기는 두뇌 퍼즐 | **[퍼즐 풀러 가기 →](https://ssnkoster.github.io/puzzle/)** · [GitHub 저장소](https://github.com/ssnkoster/puzzle) |
+
+---
+
 **고드름소프트 대표 · SW·AI 솔루션 개발**<br>
 Founder of **GODREAM SOFT** · Software, AI & Automation
 
